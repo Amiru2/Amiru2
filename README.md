@@ -4,13 +4,21 @@
 
 <img src="./assets/typing.svg" alt="Building reliable mobile apps · Offline-first · Bluetooth · REST APIs" />
 
-<sub>Colombo, Sri Lanka ☕</sub>
+<sub>🏡 Colombo, Sri Lanka &nbsp;·&nbsp; ☕ powered by tea &nbsp;·&nbsp; 🌙 best ideas after sunset</sub>
 
 </div>
 
 <br>
 
-## 🌿 About
+<div align="center">
+  <img src="./assets/divider.svg" width="420" alt="" />
+</div>
+
+## 🕯️ Pull up a chair
+
+Hi, I'm **Amiru**. I build mobile apps that stay calm when the real world gets messy: weak signal, hardware that needs to talk, workflows that can't wait for a connection.
+
+I work across mobile, backend integrations, database design, and deployment. I like owning a feature from the first sketch to the release, and turning something complicated into something that simply works.
 
 ```dart
 final amiru = Developer(
@@ -18,15 +26,40 @@ final amiru = Developer(
   focus: ['Flutter', 'Android', 'Offline-first systems'],
   also: ['Backend integrations', 'Database design', 'Deployment'],
   philosophy: 'Own the feature, simplify the workflow, ship it reliably.',
-  fuel: '☕ tea',
+  fuel: '☕ tea, always',
 );
 ```
 
-I build mobile applications that solve real problems, from offline-first systems to production-ready apps. I like taking ownership of a feature and turning a complicated workflow into something calm and dependable.
+<br>
+
+## 🌱 What I'm up to
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+**🔨 Building**<br>
+<sub>Offline-first Flutter apps with reliable sync</sub>
+
+</td>
+<td width="33%" valign="top" align="center">
+
+**🔌 Connecting**<br>
+<sub>Bluetooth devices, scales, and REST backends</sub>
+
+</td>
+<td width="33%" valign="top" align="center">
+
+**🎯 Refining**<br>
+<sub>Testing, debugging, and small improvements</sub>
+
+</td>
+</tr>
+</table>
 
 <br>
 
-## 🧰 Tech Stack
+## 🧺 My toolbox
 
 <div align="center">
 
@@ -43,9 +76,50 @@ I build mobile applications that solve real problems, from offline-first systems
 
 <br>
 
-## 🔄 How I Build Offline-First
+## 🍵 Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🛞 CEAT SL
+A production app for exploring tyres and connecting customers with dealers.
+
+- Vehicle-based tyre search
+- Dealer locator and order history
+- API integrations and mobile UI
+
+[Google Play](https://play.google.com/store/apps/details?id=com.ceat.CEAT_SL) · [App Store](https://apps.apple.com/lk/app/ceat-sl/id6738712521)
+
+</td>
+<td width="50%" valign="top">
+
+### 🍃 TeaWei
+A mobile app built around real tea estate workflows.
+
+- Offline weighment and synchronisation
+- Employee attendance and field operations
+- Bluetooth weighing-scale integration
+- AI-powered face recognition
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>🧶 More of my work</b></summary>
+<br>
+
+Attendance systems, face recognition, inventory workflows, Bluetooth integrations, and internal business applications.
+
+</details>
+
+<br>
+
+## 🗺️ How offline-first works for me
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'primaryColor':'#f3e3d0','primaryTextColor':'#5b4636','primaryBorderColor':'#c9ad90','lineColor':'#b59b82','secondaryColor':'#dfeadf','tertiaryColor':'#fff8ef'}}}%%
 flowchart LR
     A[📱 Flutter App] --> B[(SQLite<br/>local store)]
     B --> C{Online?}
@@ -81,51 +155,16 @@ Testing, debugging, deployment, and ongoing improvements.
 
 <br>
 
-## 📱 Projects
+<div align="center">
+  <img src="./assets/divider.svg" width="420" alt="" />
+</div>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛞 CEAT SL
-A production app for exploring tyres and connecting customers with dealers.
-
-- Vehicle-based tyre search
-- Dealer locator and order history
-- API integrations and mobile UI
-
-[Google Play](https://play.google.com/store/apps/details?id=com.ceat.CEAT_SL) · [App Store](https://apps.apple.com/lk/app/ceat-sl/id6738712521)
-
-</td>
-<td width="50%" valign="top">
-
-### 🍃 TeaWei
-A mobile app built around real tea estate workflows.
-
-- Offline weighment and synchronisation
-- Employee attendance and field operations
-- Bluetooth weighing-scale integration
-- AI-powered face recognition
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>🛠️ Other work</b></summary>
-<br>
-
-Attendance systems, face recognition, inventory workflows, Bluetooth integrations, and internal business applications.
-
-</details>
-
-<br>
-
-## ☕ Get in Touch
+## 💌 Let's talk
 
 <div align="center">
 
-Always happy to talk about mobile development, interesting projects, or a good cup of tea.
+Got a project, an idea, or just want to talk mobile development?<br>
+The kettle's on. ☕
 
 <br>
 
@@ -136,10 +175,14 @@ Always happy to talk about mobile development, interesting projects, or a good c
   <img src="https://img.shields.io/badge/LinkedIn-7aa2c4?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
+<br><br>
+
+<sub><i>"Think → Build → Test → Ship → Improve"</i></sub>
+
 </div>
 
 <img src="./assets/footer.svg" width="100%" alt="" />
 
 <div align="center">
-  <sub>Writing code, solving problems, and getting better with every build.</sub>
+  <sub>Writing code, solving problems, and getting better with every build. 🌿</sub>
 </div>

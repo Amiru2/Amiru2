@@ -4,7 +4,7 @@
 <clipPath id="c1"><rect x="153.5" y="0" width="0" height="40"><animate attributeName="width" dur="15s" repeatCount="indefinite" calcMode="linear" keyTimes="0.0000;0.3333;0.4433;0.6233;0.6617;1.0000" values="0.0;0.0;333.0;333.0;0.0;0.0"/></rect></clipPath>
 <clipPath id="c2"><rect x="153.5" y="0" width="0" height="40"><animate attributeName="width" dur="15s" repeatCount="indefinite" calcMode="linear" keyTimes="0.0000;0.6667;0.7767;0.9567;0.9950;1.0000" values="0.0;0.0;333.0;333.0;0.0;0.0"/></rect></clipPath>
 </defs>
-<text x="189.5" y="26" textLength="261.0" lengthAdjust="spacing" clip-path="url(#c0)" font-family="'Fira Code', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="15" fill="#7aa08e">Building reliable mobile apps</text>
-<text x="153.5" y="26" textLength="333.0" lengthAdjust="spacing" clip-path="url(#c1)" font-family="'Fira Code', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="15" fill="#7aa08e">Offline-first · Bluetooth · REST APIs</text>
-<text x="153.5" y="26" textLength="333.0" lengthAdjust="spacing" clip-path="url(#c2)" font-family="'Fira Code', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="15" fill="#7aa08e">Think → Build → Test → Ship → Improve</text>
+<text x="189.5" y="26" textLength="261.0" lengthAdjust="spacing" clip-path="url(#c0)" font-family="'Fira Code', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="15" fill="#c39a73">Building reliable mobile apps</text>
+<text x="153.5" y="26" textLength="333.0" lengthAdjust="spacing" clip-path="url(#c1)" font-family="'Fira Code', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="15" fill="#c39a73">Offline-first · Bluetooth · REST APIs</text>
+<text x="153.5" y="26" textLength="333.0" lengthAdjust="spacing" clip-path="url(#c2)" font-family="'Fira Code', 'SFMono-Regular', Consolas, 'Courier New', monospace" font-size="15" fill="#c39a73">Think → Build → Test → Ship → Improve</text>
 </svg>
